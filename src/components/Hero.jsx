@@ -24,7 +24,7 @@ function Hero() {
               I design and develop premium web applications with polished UI, clean code, and meaningful motion. My focus is building products that look professional, feel fast, and scale easily.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
-              <a href="https://drive.google.com/uc?export=download&id=1cb4gzDzgJbP2k5MqolUG3ui7y15AA3v0" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-cyan-500 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400">
+              <a href="https://drive.google.com/file/d/11IfNwX5sOkDaHEY-QvdgcItU3Hj8b6lN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-cyan-500 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-cyan-400">
                 <FiDownload className="mr-2 h-4 w-4" />
                 Download Resume
                 <ArrowRight className="ml-2 h-4 w-4" />
